@@ -1,0 +1,2 @@
+# No extra pip dependencies (rclpy + mavros_msgs come from the ROS 2 / MAVROS
+# installation via apt/rosdep).

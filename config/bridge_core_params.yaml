@@ -1,0 +1,12 @@
+cmd_vel_relay:
+  ros__parameters:
+    # ArduRover GUIDED mode
+    guided_mode: "GUIDED"
+    # Listen to the shaped command (guidance_governor output on vehicle).
+    # To bypass the governor: "/cmd_vel_nav"
+    cmd_vel_topic: "/cmd_vel"
+
+failsafe_node:
+  ros__parameters:
+    # MAVROS silence threshold (seconds) — triggers RTL on connection loss
+    timeout_sec: 3.0
